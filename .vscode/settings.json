@@ -1,0 +1,6 @@
+{
+  "git.path": "A:\\Git\\cmd\\git.exe",
+  "terminal.integrated.env.windows": {
+    "PATH": "A:\\Git\\cmd;${env:PATH}"
+  }
+}
