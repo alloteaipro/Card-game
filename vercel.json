@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/Card_Game_Yolka.html"
+    }
+  ]
+}
